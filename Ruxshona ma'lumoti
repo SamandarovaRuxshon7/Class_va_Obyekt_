@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+class Talaba{	
+  	public:	
+	string ism;
+	int yosh;	    
+	string jins;	
+	void misol1(){
+	cout<<"Talaba ismi:"<<ism<<endl;
+	cout<<"Talaba yoshi:"<<yosh<<endl;	
+	cout<<"Talaba jinsi:"<<jins<<endl;
+	}
+	};
+					
+	int main(){
+	Talaba t1;
+ 	t1.ism="Ruxshona";
+	 t1.jins="ayol";
+    t1.yosh=18;
+	t1.misol1()	;
+	return 0;
+	}
